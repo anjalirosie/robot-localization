@@ -2,7 +2,7 @@
 
 A robot's wheels slip, so after a while it doesn't really know where it is. This is like dropping someone in a room blindfolded and letting them peek at a few landmarks until they figure out where they're standing.
 
-**Technical side:** A simulated robot drives around a room with noisy wheel odometry and a sensor that measures distance and angle to some landmarks. I wrote a particle filter and an EKF to estimate where it is.
+A simulated robot drives around a room with noisy wheel odometry and a sensor that measures distance and angle to some landmarks. I wrote a particle filter and an EKF to estimate where it is.
 
 ![particle filter](media/particle_filter.gif)
 
